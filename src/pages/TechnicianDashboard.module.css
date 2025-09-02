@@ -1,0 +1,110 @@
+/* Layout */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e6f0ff, #ffffff);
+  padding: 40px 20px;
+}
+
+/* Card styling */
+.formGrid {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  width: 100%;
+  max-width: 600px;
+  display: grid;
+  gap: 16px;
+}
+
+/* Header */
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0078d4;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #444444;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Inputs */
+.input,
+.select,
+.fileInput {
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s ease;
+}
+
+.input:focus,
+.select:focus,
+.fileInput:focus {
+  border-color: #0078d4;
+  outline: none;
+}
+
+/* Buttons */
+.button {
+  background-color: #0078d4;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #005fa3;
+}
+
+.logoutButton {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background-color: #ffffff;
+  color: #0078d4;
+  border: 2px solid #0078d4;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logoutButton:hover {
+  background-color: #e6f0ff;
+}
+
+/* Message feedback */
+.message {
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.success {
+  background-color: #d4f4dd;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+}
+
+.error {
+  background-color: #fdecea;
+  color: #c62828;
+  border: 1px solid #f5c6cb;
+}
